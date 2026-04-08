@@ -16,7 +16,7 @@
 
 #import "MKHudManager.h"
 #import "MKNormalTextCell.h"
-#import "MKAlertController.h"
+#import "MKAlertView.h"
 
 #import "MKTableSectionLineHeader.h"
 
@@ -141,23 +141,20 @@ MKMPTextButtonCellDelegate>
     if (index == 0) {
         //DFU
         
-        NSString *msg = @"Please disconnect the load device before DFU, otherwise there may be security risks.";
-        MKAlertController *alertView = [MKAlertController alertControllerWithTitle:@""
-                                                                           message:msg
-                                                                    preferredStyle:UIAlertControllerStyleAlert];
-        alertView.notificationName = @"mk_mp_needDismissAlert";
-        UIAlertAction *cancelAction = [UIAlertAction actionWithTitle:@"Cancel" style:UIAlertActionStyleCancel handler:nil];
-        [alertView addAction:cancelAction];
         @weakify(self);
-        UIAlertAction *moreAction = [UIAlertAction actionWithTitle:@"OK" style:UIAlertActionStyleDefault handler:^(UIAlertAction * _Nonnull action) {
+        MKAlertViewAction *cancelAction = [[MKAlertViewAction alloc] initWithTitle:@"Cancel" handler:^{
+        }];
+        
+        MKAlertViewAction *confirmAction = [[MKAlertViewAction alloc] initWithTitle:@"OK" handler:^{
             @strongify(self);
             MKMPUpdateController *vc = [[MKMPUpdateController alloc] init];
             [self.navigationController pushViewController:vc animated:YES];
         }];
-        [alertView addAction:moreAction];
-        
-        [self presentViewController:alertView animated:YES completion:nil];
-        return;
+        NSString *msg = @"Please disconnect the load device before DFU, otherwise there may be security risks.";
+        MKAlertView *alertView = [[MKAlertView alloc] init];
+        [alertView addAction:cancelAction];
+        [alertView addAction:confirmAction];
+        [alertView showAlertWithTitle:@"Warning!" message:msg notificationName:@"mk_mp_needDismissAlert"];
     }
 }
 
