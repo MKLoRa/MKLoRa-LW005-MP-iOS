@@ -470,7 +470,7 @@ MKMPTabBarControllerDelegate>
         make.left.mas_equalTo(10.f);
         make.right.mas_equalTo(-10.f);
         make.top.mas_equalTo(topView.mas_bottom);
-        make.bottom.equalTo(self.view).offset(-(kSafeAreaHeight + 5.f);
+        make.bottom.equalTo(self.view).offset(-(kSafeAreaHeight + 5.f));
     }];
 }
 
