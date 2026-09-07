@@ -441,75 +441,57 @@ PODS:
     - MJRefresh (~> 3.7.5)
     - MKBaseModuleLibrary
     - MKCustomUIModule/View/MKTextField
-  - MKIotCloudManager (0.0.13):
-    - MKIotCloudManager/SDK (= 0.0.13)
-    - MKIotCloudManager/View (= 0.0.13)
-  - MKIotCloudManager/SDK (0.0.13):
-    - MKIotCloudManager/SDK/Config (= 0.0.13)
-    - MKIotCloudManager/SDK/MKNetwork (= 0.0.13)
-    - MKIotCloudManager/SDK/NetworkService (= 0.0.13)
-  - MKIotCloudManager/SDK/Config (0.0.13)
-  - MKIotCloudManager/SDK/MKNetwork (0.0.13):
-    - MKBaseModuleLibrary
-    - MKIotCloudManager/SDK/Config
-  - MKIotCloudManager/SDK/NetworkService (0.0.13):
-    - MKBaseModuleLibrary
-    - MKIotCloudManager/SDK/Config
-    - MKIotCloudManager/SDK/MKNetwork
-  - MKIotCloudManager/View (0.0.13):
-    - MKIotCloudManager/View/AccountLoginAlertView (= 0.0.13)
-    - MKIotCloudManager/View/ExitAccountAlertView (= 0.0.13)
-  - MKIotCloudManager/View/AccountLoginAlertView (0.0.13):
+  - MKIotDMApp/LoginManager (0.1.0):
+    - HHTransition
+    - MKIotDMApp/Network
+    - MLInputDodger
+  - MKIotDMApp/Network (0.1.0):
     - MKBaseModuleLibrary
     - MKCustomUIModule
-  - MKIotCloudManager/View/ExitAccountAlertView (0.0.13):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-  - MKLoRaWAN-MP (1.0.4):
-    - MKLoRaWAN-MP/ConnectModule (= 1.0.4)
-    - MKLoRaWAN-MP/CTMediator (= 1.0.4)
-    - MKLoRaWAN-MP/Expand (= 1.0.4)
-    - MKLoRaWAN-MP/Functions (= 1.0.4)
-    - MKLoRaWAN-MP/LoginManager (= 1.0.4)
-    - MKLoRaWAN-MP/SDK (= 1.0.4)
-    - MKLoRaWAN-MP/Target (= 1.0.4)
-  - MKLoRaWAN-MP/ConnectModule (1.0.4):
+  - MKLoRaWAN-MP (1.0.5):
+    - MKLoRaWAN-MP/ConnectModule (= 1.0.5)
+    - MKLoRaWAN-MP/CTMediator (= 1.0.5)
+    - MKLoRaWAN-MP/Expand (= 1.0.5)
+    - MKLoRaWAN-MP/Functions (= 1.0.5)
+    - MKLoRaWAN-MP/SDK (= 1.0.5)
+    - MKLoRaWAN-MP/Target (= 1.0.5)
+  - MKLoRaWAN-MP/ConnectModule (1.0.5):
     - MKBaseModuleLibrary
     - MKLoRaWAN-MP/SDK
-  - MKLoRaWAN-MP/CTMediator (1.0.4):
+  - MKLoRaWAN-MP/CTMediator (1.0.5):
     - CTMediator
     - MKBaseModuleLibrary
-  - MKLoRaWAN-MP/Expand (1.0.4):
+  - MKLoRaWAN-MP/Expand (1.0.5):
     - MKBaseModuleLibrary
     - MKCustomUIModule
-  - MKLoRaWAN-MP/Functions (1.0.4):
+  - MKLoRaWAN-MP/Functions (1.0.5):
     - HHTransition
     - MKBaseModuleLibrary
     - MKCustomUIModule
+    - MKIotDMApp/LoginManager
     - MKLoRaWAN-MP/ConnectModule
     - MKLoRaWAN-MP/CTMediator
     - MKLoRaWAN-MP/Expand
-    - MKLoRaWAN-MP/LoginManager
     - MKLoRaWAN-MP/SDK
     - MLInputDodger
-    - NordicDFU
-  - MKLoRaWAN-MP/LoginManager (1.0.4):
-    - MKIotCloudManager
-  - MKLoRaWAN-MP/SDK (1.0.4):
+    - NordicDFU (= 4.16.0)
+  - MKLoRaWAN-MP/SDK (1.0.5):
     - MKBaseBleModule
-  - MKLoRaWAN-MP/Target (1.0.4):
+  - MKLoRaWAN-MP/Target (1.0.5):
     - MKLoRaWAN-MP/Functions
   - MLInputDodger (1.5.2)
-  - NordicDFU (4.17.0):
-    - ZIPFoundation (= 0.9.20)
+  - NordicDFU (4.16.0):
+    - ZIPFoundation (= 0.9.19)
   - SSZipArchive (2.4.3)
   - Toast (4.1.1)
-  - ZIPFoundation (0.9.20)
+  - ZIPFoundation (0.9.19)
 
 DEPENDENCIES:
   - MKLoRaWAN-MP (from `../`)
 
 SPEC REPOS:
+  https://github.com/lovexiaoxia/MOKO-Specs.git:
+    - MKIotDMApp
   trunk:
     - CircleProgressBar
     - CTMediator
@@ -520,7 +502,6 @@ SPEC REPOS:
     - MKBaseBleModule
     - MKBaseModuleLibrary
     - MKCustomUIModule
-    - MKIotCloudManager
     - MLInputDodger
     - NordicDFU
     - SSZipArchive
@@ -541,14 +522,14 @@ SPEC CHECKSUMS:
   MKBaseBleModule: 15aa067c4e408a473e025b1a768ebce00a7e5949
   MKBaseModuleLibrary: b57331db53cebd9c822ce5881ee84429088dc995
   MKCustomUIModule: 6304b13cf253c678c46bb6e1ec3bd2c3bb0f0a37
-  MKIotCloudManager: 42c48390291e8293df22a8b16f6781fb634ac2ac
-  MKLoRaWAN-MP: 694aa81411523e24baf000e16d8530f829006ace
+  MKIotDMApp: 9b9e0ec6f10ce220384a82b0eaf1607be488c209
+  MKLoRaWAN-MP: 663bfe1cabdfce0fa892f87b5115a49ebfed41c1
   MLInputDodger: 79a0e420a80d0d3bba122bf2639603cc76609ba8
-  NordicDFU: a9b14cc3f36c85f9056182d9e8f5ec2ada0d2156
+  NordicDFU: 116a4ec458945889f8e0e71759e03b23c39c3482
   SSZipArchive: fe6a26b2a54d5a0890f2567b5cc6de5caa600aef
   Toast: 1f5ea13423a1e6674c4abdac5be53587ae481c4e
-  ZIPFoundation: dfd3d681c4053ff7e2f7350bc4e53b5dba3f5351
+  ZIPFoundation: b8c29ea7ae353b309bc810586181fd073cb3312c
 
-PODFILE CHECKSUM: ed6260bd652d9d1e62f1cca7e3cad42b56cc2874
+PODFILE CHECKSUM: f7f294c9293ad98ab3574ca6d201ed435dd60396
 
 COCOAPODS: 1.16.2
