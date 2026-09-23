@@ -7778,43 +7778,6 @@
 			};
 			name = Release;
 		};
-		3194BA279441EFF9EA6BB52A88B0B46E /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = E86E26646FF0EF33EDDA0DD88E08B8BA /* MKBaseBleModule.debug.xcconfig */;
-			buildSettings = {
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_MODULE_VERIFIER = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_PREFIX_HEADER = "Target Support Files/MKBaseBleModule/MKBaseBleModule-prefix.pch";
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Target Support Files/MKBaseBleModule/MKBaseBleModule-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MACH_O_TYPE = staticlib;
-				MODULEMAP_FILE = "Target Support Files/MKBaseBleModule/MKBaseBleModule.modulemap";
-				PRODUCT_MODULE_NAME = MKBaseBleModule;
-				PRODUCT_NAME = MKBaseBleModule;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_INSTALL_OBJC_HEADER = YES;
-				SWIFT_VERSION = 4.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Debug;
-		};
 		359892B41EF45A4D943856711B78C499 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 9C0DFDF94D1FC77883F283040E7B1784 /* SSZipArchive.debug.xcconfig */;
@@ -8542,6 +8505,44 @@
 			};
 			name = Release;
 		};
+		B4B6A36B25AC8D5A0F91194C57EE65B2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A96CD07B4603DBFEF138D999F4B43E4F /* MKBaseBleModule.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/MKBaseBleModule/MKBaseBleModule-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/MKBaseBleModule/MKBaseBleModule-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/MKBaseBleModule/MKBaseBleModule.modulemap";
+				PRODUCT_MODULE_NAME = MKBaseBleModule;
+				PRODUCT_NAME = MKBaseBleModule;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
 		B85358F7BF1F6A1AA2F0D962EBE8D703 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = BA6421B2D13260D2D03F7BDED014AF83 /* ZIPFoundation.debug.xcconfig */;
@@ -8780,44 +8781,6 @@
 			};
 			name = Release;
 		};
-		C74DA58FFB0E8BE9936EB86353B99603 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = A96CD07B4603DBFEF138D999F4B43E4F /* MKBaseBleModule.release.xcconfig */;
-			buildSettings = {
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_MODULE_VERIFIER = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_PREFIX_HEADER = "Target Support Files/MKBaseBleModule/MKBaseBleModule-prefix.pch";
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Target Support Files/MKBaseBleModule/MKBaseBleModule-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MACH_O_TYPE = staticlib;
-				MODULEMAP_FILE = "Target Support Files/MKBaseBleModule/MKBaseBleModule.modulemap";
-				PRODUCT_MODULE_NAME = MKBaseBleModule;
-				PRODUCT_NAME = MKBaseBleModule;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_INSTALL_OBJC_HEADER = YES;
-				SWIFT_VERSION = 4.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Release;
-		};
 		C92A338F991047F9B39184535F9295B6 /* Release */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = BEF5A2D2F45E2B3EE9B662A0D3F3A356 /* MJRefresh.release.xcconfig */;
@@ -9018,6 +8981,43 @@
 				WRAPPER_EXTENSION = bundle;
 			};
 			name = Release;
+		};
+		F6BB026C4A027BEC174FE8EEF4A687D9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E86E26646FF0EF33EDDA0DD88E08B8BA /* MKBaseBleModule.debug.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/MKBaseBleModule/MKBaseBleModule-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/MKBaseBleModule/MKBaseBleModule-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/MKBaseBleModule/MKBaseBleModule.modulemap";
+				PRODUCT_MODULE_NAME = MKBaseBleModule;
+				PRODUCT_NAME = MKBaseBleModule;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
 		};
 		F7C1FB119F2B5F736D49CD43F6EAAD89 /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -9252,8 +9252,8 @@
 		B467CC7AD9FDF9A1EE8167024FD4618D /* Build configuration list for PBXNativeTarget "MKBaseBleModule" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				3194BA279441EFF9EA6BB52A88B0B46E /* Debug */,
-				C74DA58FFB0E8BE9936EB86353B99603 /* Release */,
+				F6BB026C4A027BEC174FE8EEF4A687D9 /* Debug */,
+				B4B6A36B25AC8D5A0F91194C57EE65B2 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
