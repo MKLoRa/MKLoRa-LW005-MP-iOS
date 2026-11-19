@@ -20,7 +20,8 @@
 #import "MKMPLoRaPageModel.h"
 
 #import "MKMPLoRaAppSettingController.h"
-#import "MKMPLoRaSettingController.h"
+#import "MKLoRaFullSettingController.h"
+#import "MKMPLoRaSettingModel.h"
 
 @interface MKMPLoRaController ()<UITableViewDelegate, UITableViewDataSource>
 
@@ -62,7 +63,7 @@
 - (void)tableView:(UITableView *)tableView didSelectRowAtIndexPath:(NSIndexPath *)indexPath {
     if (indexPath.row == 1) {
         //Connection Settings
-        MKMPLoRaSettingController *vc = [[MKMPLoRaSettingController alloc] init];
+        MKLoRaFullSettingController *vc = [[MKLoRaFullSettingController alloc] initWithProtocol:[[MKMPLoRaSettingModel alloc] init]];
         [self.navigationController pushViewController:vc animated:YES];
         return;
     }
