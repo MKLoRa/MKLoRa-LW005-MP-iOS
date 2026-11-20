@@ -188,7 +188,7 @@ MKMPIndicatorColorCellDelegate>
 #pragma mark - UI
 - (void)loadSubViews {
     self.defaultTitle = @"Power Indicator Color";
-    [self.rightButton setImage:LOADICON(@"MKLoRaWAN-MP", @"MKMPIndicatorColorController", @"mp_slotSaveIcon.png") forState:UIControlStateNormal];
+    [self.rightButton setImage:LOADICON(@"MKLoRaWAN-MP", @"MKMPIndicatorColorController", @"mp_slotSaveIcon@2x.png") forState:UIControlStateNormal];
     [self.view addSubview:self.tableView];
     [self.tableView mas_makeConstraints:^(MASConstraintMaker *make) {
         make.left.mas_equalTo(0);
