@@ -27,6 +27,8 @@
 
 @interface MKMPSwitchSettingsController ()<UITableViewDelegate,
 UITableViewDataSource,
+mk_textSwitchCellDelegate,
+MKTextFieldCellDelegate,
 MKTextButtonCellDelegate>
 
 @property (nonatomic, strong)MKBaseTableView *tableView;

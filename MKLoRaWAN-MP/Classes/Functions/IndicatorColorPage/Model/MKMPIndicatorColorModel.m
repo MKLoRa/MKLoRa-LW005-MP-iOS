@@ -116,11 +116,11 @@
 }
 
 - (BOOL)validParams {
-    if (self.colorType == mk_mp_ledColorTransitionSmoothly || self.colorType == mk_mp_ledColorTransitionDirectly) {
+    if (self.colorType == (mp_ledColorType)mk_mp_ledColorTransitionSmoothly || self.colorType == (mp_ledColorType)mk_mp_ledColorTransitionDirectly) {
         NSInteger maxValue = 4416;
-        if (self.productModel == mk_mp_productModel_America) {
+        if (self.productModel == (mp_productModel)mk_mp_productModel_America) {
             maxValue = 2160;
-        }else if (self.productModel == mk_mp_productModel_UK) {
+        }else if (self.productModel == (mp_productModel)mk_mp_productModel_UK) {
             maxValue = 3588;
         }
         if (self.b_color < 1 || self.b_color > (maxValue - 5)) {

@@ -13,7 +13,8 @@
 
 #import "MKAlertView.h"
 
-#import "MKMPLoRaController.h"
+#import "MKLoRaController.h"
+#import "MKMPLoRaPageModel.h"
 #import "MKMPGeneralController.h"
 #import "MKMPBleSettingsController.h"
 #import "MKMPDeviceSettingController.h"
@@ -33,6 +34,8 @@
 @end
 
 @implementation MKMPTabBarController
+
+@dynamic delegate;
 
 - (void)dealloc {
     NSLog(@"MKMPTabBarController销毁");
@@ -155,7 +158,8 @@
 }
 
 - (void)loadSubPages {
-    MKMPLoRaController *loraPage = [[MKMPLoRaController alloc] init];
+    MKLoRaController *loraPage = [[MKLoRaController alloc] init];
+    loraPage.protocol = [[MKMPLoRaPageModel alloc] init];
     loraPage.tabBarItem.title = @"LORA";
     loraPage.tabBarItem.image = LOADICON(@"MKLoRaWAN-MP", @"MKMPTabBarController", @"mp_lora_tabBarUnselected.png");
     loraPage.tabBarItem.selectedImage = LOADICON(@"MKLoRaWAN-MP", @"MKMPTabBarController", @"mp_lora_tabBarSelected.png");

@@ -19,7 +19,8 @@
 
 #import "MKMPOverProtectionController.h"
 
-@interface MKMPProtectionSettingsController ()
+@interface MKMPProtectionSettingsController ()<UITableViewDelegate,
+UITableViewDataSource>
 
 @property (nonatomic, strong)MKBaseTableView *tableView;
 

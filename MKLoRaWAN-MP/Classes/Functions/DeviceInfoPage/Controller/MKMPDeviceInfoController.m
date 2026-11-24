@@ -24,7 +24,8 @@
 
 #import "MKMPDeviceInfoModel.h"
 
-#import "MKMPUpdateController.h"
+#import "MKLoRaUpdateController.h"
+#import "MKMPUpdateModel.h"
 
 @interface MKMPDeviceInfoController ()<UITableViewDelegate,
 UITableViewDataSource,
@@ -147,7 +148,8 @@ MKMPTextButtonCellDelegate>
         
         MKAlertViewAction *confirmAction = [[MKAlertViewAction alloc] initWithTitle:@"OK" handler:^{
             @strongify(self);
-            MKMPUpdateController *vc = [[MKMPUpdateController alloc] init];
+            MKLoRaUpdateController *vc = [[MKLoRaUpdateController alloc] init];
+            vc.protocol = [[MKMPUpdateModel alloc] init];
             [self.navigationController pushViewController:vc animated:YES];
         }];
         NSString *msg = @"Please disconnect the load device before DFU, otherwise there may be security risks.";
